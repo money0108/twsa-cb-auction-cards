@@ -4,6 +4,16 @@
 
 檔名格式：競拍 `YYYYMMDD_CB代號_p1.png`、`YYYYMMDD_CB代號_p2.png`；詢圈 `cards/bookbuilding/YYYY-MM-DD/YYYYMMDD_CB代號_p[12].png`。
 
+## 圖卡基準日：2026-12-15
+
+### 23673 詢圈
+
+[詢圈定價與股價](cards/bookbuilding/2026-12-15/20261215_23673_p1.png) ｜ [詢圈後行事曆](cards/bookbuilding/2026-12-15/20261215_23673_p2.png)
+
+![23673 詢圈定價與股價](cards/bookbuilding/2026-12-15/20261215_23673_p1.png)
+
+![23673 詢圈後行事曆](cards/bookbuilding/2026-12-15/20261215_23673_p2.png)
+
 ## 圖卡基準日：2026-12-14
 
 ### 31471 詢圈
